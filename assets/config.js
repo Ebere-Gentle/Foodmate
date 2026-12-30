@@ -1,0 +1,1 @@
+window.FOODMATE_CONFIG={supabaseUrl:"https://ktpgbpbnasdfljuhqsba.supabase.co",supabasePublishableKey:"sb_publishable_VXe4xvy8SmCQmWPTE50kVQ_jXQLzCq",launchArea:"Owo",paymentsEnabled:false};
